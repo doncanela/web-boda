@@ -250,6 +250,7 @@ main > section:not(.hero) {
 .monogram span {
   font-size: 1rem;
   font-style: italic;
+  color: var(--sky);
   position: relative;
   bottom: 4px;
   margin: 0 6px;
@@ -291,7 +292,7 @@ nav a.active {
   margin: auto;
 }
 .invitation {
-  max-width: 66.25rem;
+  max-width: 90rem;
   margin: auto;
   text-align: center;
   padding: 58px 85px 36px;
@@ -310,7 +311,7 @@ nav a.active {
   margin: 0 10px;
 }
 .date {
-  font-size: 0.79rem;
+  font-size: clamp(0.79rem, 0.95vw, 1.15rem);
   letter-spacing: 0.16em;
 }
 .small-rule {
@@ -319,28 +320,28 @@ nav a.active {
   margin: 22px auto;
 }
 .hero-copy {
-  font-size: 0.97rem;
+  font-size: clamp(0.97rem, 1.15vw, 1.4rem);
   line-height: 1.75;
 }
 .hero-venues {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 35px;
-  max-width: 580px;
+  gap: clamp(35px, 3.5vw, 80px);
+  max-width: clamp(580px, 46vw, 960px);
   margin: 20px auto 26px;
 }
 .hero-venues img {
-  height: 130px;
+  height: clamp(130px, 12vw, 260px);
   width: 100%;
   object-fit: contain;
 }
 .hero-venues .italic {
   font-style: italic;
-  font-size: 1rem;
+  font-size: clamp(1rem, 1.3vw, 1.6rem);
   margin: 8px 0 0;
 }
 .hero-venues span {
-  font-size: 0.78rem;
+  font-size: clamp(0.78rem, 0.95vw, 1.1rem);
 }
 .button {
   display: inline-flex;
@@ -363,7 +364,7 @@ nav a.active {
 }
 .hero-foot {
   font-family: Arial, sans-serif;
-  font-size: 0.54rem;
+  font-size: clamp(0.54rem, 0.65vw, 0.8rem);
   letter-spacing: 0.22em;
   margin: 22px 0 0;
 }
@@ -996,7 +997,7 @@ h3 {
   letter-spacing: 0;
 }
 .invitation h1 {
-  font-size: clamp(3.7rem, 7.8vw, 7rem);
+  font-size: clamp(3.7rem, 7.8vw, 10.5rem);
 }
 .invitation h1 span {
   font-family: "Parfumerie", cursive;
@@ -1005,6 +1006,13 @@ h3 {
 }
 .signature {
   font-size: 2.7rem;
+}
+footer .signature {
+  font-family: "Parfumerie", cursive;
+  font-size: 3.2rem;
+}
+footer .signature span {
+  color: var(--sky);
 }
 /* Cubre la franja del marco para que el contenido no asome por encima del menú fijo */
 .site-header::before {

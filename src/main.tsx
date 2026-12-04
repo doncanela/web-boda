@@ -699,7 +699,9 @@ function App() {
         </Routes>
       </main>
       <footer>
-        <p className="signature">Paula & Javier</p>
+        <p className="signature">
+          Paula <span>&</span> Javier
+        </p>
         <p className="eyebrow">06.11.2027 · GRANADA</p>
         <div>
           <span>Hecho con mucha ilusión</span>
